@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Моє портфоліо</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        .hero {
+            background: #f8f9fa;
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .gallery img {
+            transition: 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="#">Portfolio</a>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#about">Про себе</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Навички</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Проєкти</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Контакти</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+        <button data-bs-target="#carouselExample" data-bs-slide-to="0" class="active"></button>
+        <button data-bs-target="#carouselExample" data-bs-slide-to="1"></button>
+        <button data-bs-target="#carouselExample" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="photo/fon.avif" class="d-block w-100" style="height: 400px; object-fit: cover;">>
+        </div>
+        <div class="carousel-item">
+            <img src="photo/fon2.webp" class="d-block w-100" style="height: 400px; object-fit: cover;">
+        </div>
+        <div class="carousel-item">
+            <img src="https://via.placeholder.com/1200x400" class="d-block w-100">
+        </div>
+    </div>
+
+    <button class="carousel-control-prev" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<section class="hero">
+    <div class="container">
+        <h1>Привіт! Я веб-розробник</h1>
+        <p>Створюю сучасні сайти</p>
+        <a href="#contact" class="btn btn-primary">Зв'язатися</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="container my-5">
+    <div class="row">
+        <div class="col-md-6">
+            <img src="photo/me.png" class="img-fluid">
+        </div>
+        <div class="col-md-6">
+            <h2>Про себе</h2>
+            <p>Я Корнелія,створюю сучасні веб-сайти та навчаюсь в ПГФК </p>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="bg-light py-5">
+    <div class="container text-center">
+        <h2>Мої навички</h2>
+        <div class="row mt-4">
+            <div class="col-md-3 col-6">
+                <i class="bi bi-filetype-html fs-1"></i>
+                <p>HTML</p>
+            </div>
+            <div class="col-md-3 col-6">
+                <i class="bi bi-filetype-css fs-1"></i>
+                <p>CSS</p>
+            </div>
+            <div class="col-md-3 col-6">
+                <i class="bi bi-bootstrap fs-1"></i>
+                <p>Bootstrap</p>
+            </div>
+            <div class="col-md-3 col-6">
+                <i class="bi bi-code-slash fs-1"></i>
+                <p>JavaScript</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="container my-5">
+    <h2 class="text-center">Мої проєкти</h2>
+    <div class="row mt-4">
+        <div class="col-md-4">
+            <div class="card">
+                <img src="photo/proect1.png" class="card-img-top">
+                <div class="card-body">
+                    <h5>Проєкт 1</h5>
+                    <a href="#" class="btn btn-primary">Детальніше</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <img src="photo/proect2.webp" class="card-img-top">
+                <div class="card-body">
+                    <h5>Проєкт 2</h5>
+                    <a href="#" class="btn btn-primary">Детальніше</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <img src="photo/proect3.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h5>Проєкт 3</h5>
+                    <a href="#" class="btn btn-primary">Детальніше</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="container my-5 gallery">
+    <h2 class="text-center">Галерея</h2>
+    <div class="row">
+        <div class="col-lg-3 col-md-6 col-12 mb-3">
+            <img src="photo/image2.png" class="img-fluid">
+        </div>
+        <div class="col-lg-3 col-md-6 col-12 mb-3">
+            <img src="photo/image1.png" class="img-fluid">
+        </div>
+        <div class="col-lg-3 col-md-6 col-12 mb-3">
+            <img src="photo/image4.png" class="img-fluid">
+    </div>
+</section>
+
+<section id="contact" class="bg-light py-5">
+    <div class="container">
+        <h2 class="text-center">Контакти</h2>
+        <form class="mt-4">
+            <div class="mb-3">
+                <input type="text" class="form-control" placeholder="Ім'я">
+            </div>
+            <div class="mb-3">
+                <input type="email" class="form-control" placeholder="Email">
+            </div>
+            <div class="mb-3">
+                <textarea class="form-control" rows="4" placeholder="Повідомлення"></textarea>
+            </div>
+            <button class="btn btn-primary">Надіслати</button>
+        </form>
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
